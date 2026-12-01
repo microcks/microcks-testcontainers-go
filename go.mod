@@ -1,6 +1,6 @@
 module microcks.io/testcontainers-go
 
-go 1.25.8
+go 1.26.0
 
 require (
 	cloud.google.com/go/pubsub/v2 v2.7.0
@@ -13,7 +13,7 @@ require (
 	github.com/testcontainers/testcontainers-go/modules/gcloud v0.40.0
 	github.com/testcontainers/testcontainers-go/modules/kafka v0.40.0
 	github.com/testcontainers/testcontainers-go/modules/rabbitmq v0.40.0
-	golang.org/x/mod v0.38.0
+	golang.org/x/mod v0.43.0
 	google.golang.org/api v0.287.1
 	google.golang.org/grpc v1.83.0
 	microcks.io/go-client v0.5.0
